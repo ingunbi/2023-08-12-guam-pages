@@ -31,7 +31,7 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 28%",
     "mobileObjectPosition": "50% 50%"
   },
-  "siteUrl": "https://guam-2023.chris-ingunbi.chatgpt.site",
+  "siteUrl": "https://ingunbi.github.io/2023-08-12-guam",
   "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
   "notes": [
     {
