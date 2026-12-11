@@ -31,8 +31,8 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 28%",
     "mobileObjectPosition": "50% 50%"
   },
-  "siteUrl": "https://ingunbi.github.io/2023-08-12-guam",
-  "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
+  "siteUrl": "https://ingunbi.github.io/2023-08-12-guam-pages/",
+  "hubUrl": "https://ingunbi.github.io/our-travel-journal-pages/#journeys",
   "notes": [
     {
       "title": "나흘을 잇는 장소들",
